@@ -26,7 +26,7 @@ public class Test {
 
         ServicePersonne service = new ServicePersonne();
         try {
-            Personne p = new Personne("Saberoo", "hamouda", 30);
+            Personne p = new Personne("Saberoo", "hamouda", 55);
             boolean added = service.ajouter(p);
             System.out.println("Ajouté: " + added + " -> id=" + p.getId());
 
@@ -38,8 +38,8 @@ public class Test {
             System.out.println("Trouvé par id: " + found);
 
             if (found != null) {
-                found.setNom("Si Sassi");
-                found.setAge(31);
+                found.setNom("MOEZZ");
+                found.setAge(77);
                 boolean updated = service.modifier(found);
                 System.out.println("Mis à jour: " + updated);
                 System.out.println("Après mise à jour:");
